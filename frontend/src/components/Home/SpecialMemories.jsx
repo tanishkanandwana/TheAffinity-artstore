@@ -64,6 +64,8 @@ const SpecialMemories = () => {
       <video
         className="absolute inset-0 w-full h-full object-cover"
         src="/gift-wrapping-woman-tie-a-white-ribbon-bow.mp4"
+        loading="lazy"
+  decoding="async"
         autoPlay
         muted
         loop
@@ -117,6 +119,8 @@ const SpecialMemories = () => {
                 <img
                   src={item.image}
                   alt={item.title}
+                  loading="lazy"
+  decoding="async"
                   className="h-64 w-full object-cover"
                 />
 

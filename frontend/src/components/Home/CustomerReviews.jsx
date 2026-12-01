@@ -140,6 +140,8 @@ const CustomerReviews = () => {
                 <img
                   src={item.image}
                   alt={item.title}
+                  loading="lazy"
+  decoding="async"
                   className="h-64 w-full object-cover"
                 />
 

@@ -16,6 +16,7 @@ const AboutUs = () => {
           alt="About The Affinity Arts"
           className="block w-full h-auto"
           loading="lazy"
+  decoding="async"
         />
       </picture>
     </section>

@@ -72,6 +72,8 @@ const ArtCard = ({data, favourite}) => {
           <img
             src={fixedImageUrl}
             alt={data.type || "art image"}
+            loading="lazy"
+  decoding="async"
             className="w-full h-full object-cover"
           />
         </div>
