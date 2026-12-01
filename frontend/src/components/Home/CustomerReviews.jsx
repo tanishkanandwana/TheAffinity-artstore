@@ -3,61 +3,61 @@ import { motion } from "framer-motion";
 
 const memories = [
   {
-    image: "review6.jpg",
+    image: "review6.webp",
      clientName: "",
     title: "",
     desc: ""
   },
   {
-    image: "review10.jpg",
+    image: "review10.webp",
      clientName: "",
     title: "",
     desc: ""
   },
   {
-    image: "review2.jpg",
+    image: "review2.webp",
      clientName: "",
     title: "",
     desc: ""
   },
   {
-    image: "review3.jpg",
+    image: "review3.webp",
      clientName: "",
     title: "",
     desc: ""
   },
   {
-    image: "review8.jpg",
+    image: "review8.webp",
      clientName: "",
     title: "",
     desc: ""
   },
   {
-    image: "review4.jpg",
+    image: "review4.webp",
      clientName: "",
     title: "",
     desc: ""
   },
   {
-    image: "review5.jpg",
+    image: "review5.webp",
      clientName: "",
     title: "",
     desc: ""
   },
   {
-    image: "review1.jpg",
+    image: "review1.webp",
      clientName: "",
     title: "",
     desc: ""
   },
   {
-    image: "review7.jpg",
+    image: "review7.webp",
      clientName: "",
     title: "",
     desc: ""
   },
   {
-    image: "review8.jpg",
+    image: "review8.webp",
      clientName: "",
     title: "",
     desc: ""

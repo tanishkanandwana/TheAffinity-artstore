@@ -28,7 +28,7 @@ const Loader = () => {
       {/* Logo */}
       <div className="flex h-28 w-28 items-center justify-center rounded-full bg-white shadow-[0_4px_30px_rgba(102,22,56,0.06)] sm:h-32 sm:w-32">
         <img
-          src="/favicon.png"
+          src="/favicon.webp"
           alt="The Affinity Arts"
           className="h-16 w-16 object-contain sm:h-20 sm:w-20"
         />

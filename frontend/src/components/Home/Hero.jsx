@@ -60,7 +60,7 @@ const Hero = () => {
   />
 
   <motion.img
-    src="./heroimage.jpg"
+    src="./heroimage.webp"
     alt="The Affinity Arts"
     className="absolute inset-0 w-full h-full object-cover opacity-80"
 

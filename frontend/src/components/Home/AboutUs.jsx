@@ -7,12 +7,12 @@ const AboutUs = () => {
         {/* Mobile and small devices */}
         <source
           media="(max-width: 767px)"
-          srcSet="/ABOUTSD.png"
+          srcSet="/ABOUTSD.webp"
         />
 
         {/* Desktop and laptop devices */}
         <img
-          src="/ABOUT.png"
+          src="/ABOUT.webp"
           alt="About The Affinity Arts"
           className="block w-full h-auto"
           loading="lazy"

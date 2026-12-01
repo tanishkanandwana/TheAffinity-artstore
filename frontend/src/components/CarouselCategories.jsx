@@ -10,26 +10,26 @@ const categories = [
       // { title: "Birthday", img: "bday.jpg" },
       
        
-        { title: "Customised-Gifts", img: "magazine.jpg", badge: "Trending" },
-       { title: "Keychains", img: "Keychain.jpg" },
-    { title: "Decor Essentials", img: "yellow.jpg" },
- { title: "Frames", img: "frames.jpg" },
+        { title: "Customised-Gifts", img: "magazine.webp", badge: "Trending" },
+       { title: "Keychains", img: "Keychain.webp" },
+    { title: "Decor Essentials", img: "yellow.webp" },
+ { title: "Frames", img: "frames.webp" },
  
 
-      { title: "Resin", img: "RESINN.jpeg" },
+      { title: "Resin", img: "RESINN.webp" },
       //  { title: "phone-cases", img: "phonecase.jpg" },
         
-    { title: "Bouquets", img: "bouquet.jpg" },
-    { title: "Crochet", img: "crochet.jpg" },
+    { title: "Bouquets", img: "bouquet.webp" },
+    { title: "Crochet", img: "crochet.webp" },
     
-  { title: "Paintings", img: "polaroid.jpg" },
-  { title: "Rakhi", img: "rakhi.jpg" },
-  { title: "Diwali-Special", img: "DIWALII.png" },
-  { title: "Bookmarks", img: "bookmark.jpg" },
+  { title: "Paintings", img: "polaroid.webp" },
+  { title: "Rakhi", img: "rakhi.webp" },
+  { title: "Diwali-Special", img: "DIWALII.webp" },
+  { title: "Bookmarks", img: "bookmark.webp" },
   
   
    
-  { title: "Fabrics", img: "fabric.jpg" },
+  { title: "Fabrics", img: "fabric.webp" },
   
   
   // add more if needed

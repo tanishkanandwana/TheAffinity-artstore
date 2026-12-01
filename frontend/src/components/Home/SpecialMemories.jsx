@@ -3,53 +3,53 @@ import { motion } from "framer-motion";
 
 const memories = [
   {
-    image: "memories1.jpg",
+    image: "memories1.webp",
     title: "",
     desc: ""
   },
   {
-    image: "memories2.jpeg",
+    image: "memories2.webp",
     title: "",
     desc: ""
   },
   {
-    image: "memories5.jpeg",
+    image: "memories5.webp",
     title: "",
     desc: ""
   },
   {
-    image: "memories4.jpg",
+    image: "memories4.webp",
     title: "",
     desc: ""
   },
   {
-    image: "memories6.jpg",
+    image: "memories6.webp",
     title: "",
     desc: ""
   },
    {
-    image: "memories12.jpg",
+    image: "memories12.webp",
     title: "",
     desc: ""
   },
      {
-    image: "memories9.jpg",
+    image: "memories9.webp",
     title: "",
     desc: ""
   },
 
    {
-    image: "memories7.jpg",
+    image: "memories7.webp",
     title: "",
     desc: ""
   },
     {
-    image: "memories8.jpg",
+    image: "memories8.webp",
     title: "",
     desc: ""
   },
     {
-    image: "memories11.jpg",
+    image: "memories11.webp",
     title: "",
     desc: ""
   }
