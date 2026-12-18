@@ -86,7 +86,7 @@ const Home = () => {
         "
       >
         <p className="text-[10px] sm:text-xs md:text-sm font-semibold tracking-wide whitespace-nowrap">
-         Enjoy a FREE Handmade Keychain Worth ₹199 on Orders Above ₹1,199   🎅 
+         Get a FREE Keychain Worth ₹199 on Orders Above ₹1,199 🎅 
         </p>
       </div>
 
