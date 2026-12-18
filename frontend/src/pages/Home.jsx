@@ -75,20 +75,20 @@ const Home = () => {
       style={{ fontFamily: "'Cinzel Decorative', cursive" }}
     >
       {/* Announcement Strip */}
-      {/* <div
+      <div
         className="
           w-full h-9 sm:h-10
-          bg-[#661638]
-          text-[#E5C46A]
+          bg-[#173D2B]
+          text-[#FFFFFF]
           flex items-center justify-center
           text-center px-3 overflow-hidden
           relative z-30
         "
       >
         <p className="text-[10px] sm:text-xs md:text-sm font-semibold tracking-wide whitespace-nowrap">
-        
+         Enjoy a FREE Handmade Keychain Worth ₹199 on Orders Above ₹1,199   🎅 
         </p>
-      </div> */}
+      </div>
 
       {/* MOBILE: Hero image with categories overlaid on top */}
       <div className="relative md:hidden">
